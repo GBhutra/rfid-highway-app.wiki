@@ -43,8 +43,8 @@ Two types of antennas are employed in the RFID Highway system; RF (radio-frequen
 
 ##RF Antennas
 
-The RF antennas currently used and tested with the system are Yagi YA9-9 directional antennas. These antennas are rated at 9 dBi with a frequency range of 860-960 MHz. They are connected directly to the ThingMagic M6e reader module using N-type to MMCX cables.
+The RF antennas currently used and tested with the system are Yagi YA9-9 directional antennas. These antennas are rated at 9 dBi with a frequency range of 860-960 MHz. They are connected directly to the ThingMagic M6e reader module using N-type to MMCX cables. The RF antennas are mounted on the vehicle in such a way that they are perpendicular to the vehicle (pointing to the sides of the road), with one antenna on either side of the vehicle. They are mounted at a height range of 7-8 feet from the ground. The current mounting system utilizes a magnetic pad attached to the roof for one antenna, and a window-mounted unit that uses clips and suction cups for the other antenna. ******* Mounting system subject to change.
 
 ##GPS Antenna
 
-The RasPiGNSS expansion board requires the use of an external active GPS antenna for its GNSS readings. The antenna used and tested with the RFID Highway system has a gain of 28 dB and a bandwidth of 10 MHz. This antenna is connected directly to the RasPiGNSS board via an SMA connection. 
+The RasPiGNSS expansion board requires the use of an external active GPS antenna for its GNSS readings. The antenna used and tested with the RFID Highway system has a gain of 28 dB and a bandwidth of 10 MHz. This antenna is connected directly to the RasPiGNSS board via an SMA connection. The antenna simply needs to be on top of the vehicle for the most accurate GPS readings possible. The antenna used in the RFID Highways system thus far has been magnetic and is placed on the center of the roof of the vehicle, but other mounting or positioning options are viable as well.
