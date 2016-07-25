@@ -14,10 +14,10 @@ While in use the Raspberry Pi is controlled primarily through touch controls, bu
 
 The specifications and features for the Raspberry Pi are listed below:
 
-*1.2 GHz 64 bit quad-core ARMv8 CPU
-*802.11n Wireless LAN
-*Bluetooth 4.1
-*Bluetooth Low Energy (BLE)
+* 1.2 GHz 64 bit quad-core ARMv8 CPU
+* 802.11n Wireless LAN
+* Bluetooth 4.1
+* Bluetooth Low Energy (BLE)
 
 #RasPiGNSS Expansion Board
 
