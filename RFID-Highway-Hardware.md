@@ -18,6 +18,10 @@ The specifications and features for the Raspberry Pi are listed below:
 * 802.11n Wireless LAN
 * Bluetooth 4.1
 * Bluetooth Low Energy (BLE)
+* 1 GB RAM
+* 4 Full USB Ports
+* 40 GPIO Pins
+* Full HDMI and Ethernet Ports
 
 #RasPiGNSS Expansion Board
 
