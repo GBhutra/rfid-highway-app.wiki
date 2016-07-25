@@ -10,7 +10,7 @@ The RFID Highway App is what allows maintenance workers to interact with the sys
 
 #Devices used in this system
 
-The software runs on a Raspberry Pi 3 Model B, which is connected to the official Raspberry Pi 7 inch touchscreen display. The system includes a RasPiGNSS "Aldebaran" expansion board and an external powered GPS antenna for accurate GPS readings. Passive RFID tags are attached to designated signs and structures along highways, which are read using Yagi radio antennas. The radio antennas are connected to an Impinj Speedway RFID reader, which is connected to the Raspberry Pi through an ethernet connection. The entire system is powered using a standard 12 volt DC car charger port.
+The software runs on a Raspberry Pi 3 Model B, which is connected to an official Raspberry Pi 7 inch touchscreen display. The system includes a RasPiGNSS "Aldebaran" expansion board and an external powered GPS antenna for accurate GPS readings. Passive RFID tags are attached to designated signs and structures along highways, which are read using Yagi radio antennas. The radio antennas are connected to an Impinj Speedway RFID reader, which is connected to the Raspberry Pi through an Ethernet connection. The entire system is powered using a standard 12 volt DC car charger port.
 
 #Project Goals
 
