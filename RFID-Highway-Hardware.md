@@ -29,7 +29,7 @@ The RasPiGNSS "Aldebaran" expansion board is what allows the system to be operat
 
 #RFID Reader Module
 
-The RFID Highway system uses the ThingMagic Mercury 6e (M6e) UHF RFID reader module for all of the RFID tag readings. This particular reader module was used because its small form-factor enabled the device to be contained as a single unit, and it offers a high level of performance. It features four antenna ports (MMCX connectors) and either serial or USB interfaces. This reader module supports a UHF (ultra-high frequency) RFID range of 860-960 MHz in addition to multiple RFID read protocols, including EPCglobal Gen 2 ISO 18000-6C, ISO 18000-6B, and IP-X. The module requires 5 volts to operate, which allows it to be powered through the Raspberry Pi.
+The RFID Highway system uses the ThingMagic Mercury 6e (M6e) UHF RFID reader module for all of the RFID tag readings. This particular reader module was used because its small form-factor enabled the device to be contained as a single unit, and it offers a high level of performance. It features four antenna ports (MMCX connectors) and an option for either serial or USB interfaces. This reader module supports a UHF (ultra-high frequency) RFID range of 860-960 MHz in addition to multiple RFID read protocols, including EPCglobal Gen 2 ISO 18000-6C, ISO 18000-6B, and IP-X. The module requires 5 volts to operate, which allows it to be powered through the Raspberry Pi.
 
 #Display
 
