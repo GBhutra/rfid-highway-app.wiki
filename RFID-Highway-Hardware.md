@@ -8,7 +8,9 @@ The RFID Highway system is designed to be fully operated and powered in standard
 
 #RasPiGNSS Expansion Board
 
-#RFID Reader
+#RFID Reader Module
+
+ThingMagic Mercury 6e
 
 #Display
 
