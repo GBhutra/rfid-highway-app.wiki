@@ -35,7 +35,7 @@ The RFID Highway system uses the ThingMagic Mercury 6e (M6e) UHF RFID reader mod
 
 The display used for the RFID Highway system is the official 7-inch Raspberry Pi touchscreen display. The display has a resolution of 800x480 and is connected to the Raspberry Pi via an included adapter board. The display is powered through the Raspberry Pi's GPIO ports and it interacts with the Pi through the DSI port using a ribbon cable. Drivers included in the most up-to-date version of the Raspian OS support 10-finger touch controls as well as an on-screen keyboard. The RFID Highway app is designed to be very touch-friendly and able to be operated entirely using the touchscreen controls of the Raspberry Pi display.
 
-The entire device (Raspberry Pi, RasPiGNSS board, and ThingMagic RFID reader module) is contained within the case of the display (located on the back), and is mounted to the dashboard of the vehicle in use using a standard car GPS mounting device. ************ either friction pad or suction cup, need to get case first ******************
+The entire device (Raspberry Pi, RasPiGNSS board, and ThingMagic RFID reader module) is contained within the case of the display (located on the back of the display), and is mounted to the dashboard of the vehicle in use using a standard car GPS mounting device. ************ either friction pad or suction cup, need to get case first ******************
 
 #Antennas
 
