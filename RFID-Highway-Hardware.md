@@ -25,10 +25,26 @@ The specifications and features for the Raspberry Pi are listed below:
 
 #RasPiGNSS Expansion Board
 
+The RasPiGNSS "Aldebaran" expansion board is what allows the system to be operated with very accurate GPS positioning. The expansion board includes an NV08C-CSM integrated satellite navigation receiver module and is capable of decimeter GNSS (global navigation satellite system) position accuracy under ideal sky conditions. This expansion board is connected to and powered by the Raspberry Pi through the first 26 GPIO pins on the Pi, and it uses a UART serial connection. Additionally, an external GPS antenna is required to utilize the expansion board, which is connected to the RasPiGNSS through an SMA connector. 
+
 #RFID Reader Module
 
-ThingMagic Mercury 6e
+The RFID Highway system uses the ThingMagic Mercury 6e (M6e) UHF RFID reader module for all of the RFID tag readings. This particular reader module was used because its small form-factor enabled the device to be contained as a single unit, and it offers a high level of performance. It features four antenna ports (MMCX connectors) and either serial or USB interfaces. This reader module supports a UHF (ultra-high frequency) RFID range of 860-960 MHz in addition to multiple RFID read protocols, including EPCglobal Gen 2 ISO 18000-6C, ISO 18000-6B, and IP-X. The module requires 5 volts to operate, which allows it to be powered through the Raspberry Pi.
 
 #Display
 
+The display used for the RFID Highway system is the official 7-inch Raspberry Pi touchscreen display. The display has a resolution of 800x480 and is connected to the Raspberry Pi via an included adapter board. The display is powered through the Raspberry Pi's GPIO ports and it interacts with the Pi through the DSI port using a ribbon cable. Drivers included in the most up-to-date version of the Raspian OS support 10-finger touch controls as well as an on-screen keyboard. The RFID Highway app is designed to be very touch-friendly and able to be operated entirely using the touchscreen controls of the Raspberry Pi display.
+
+The entire device (Raspberry Pi, RasPiGNSS board, and ThingMagic RFID reader module) is contained within the case of the display (located on the back), and is mounted to the dashboard of the vehicle in use using a standard car GPS mounting device. ************ either friction pad or suction cup, need to get case first ******************
+
 #Antennas
+
+Two types of antennas are employed in the RFID Highway system; RF (radio-frequency) antennas and a GPS antenna.
+
+##RF Antennas
+
+The RF antennas currently used and tested with the system are Yagi YA9-9 directional antennas. These antennas are rated at 9 dBi with a frequency range of 860-960 MHz. They are connected directly to the ThingMagic M6e reader module using N-type to MMCX cables.
+
+##GPS Antenna
+
+The RasPiGNSS expansion board requires the use of an external active GPS antenna for its GNSS readings. The antenna used and tested with the RFID Highway system has a gain of 28 dB and a bandwidth of 10 MHz. This antenna is connected directly to the RasPiGNSS board via an SMA connection. 
