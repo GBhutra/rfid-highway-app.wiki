@@ -8,7 +8,7 @@ The RFID Highway system is designed to be fully operated and powered in standard
 
 #Raspberry Pi
 
-The primary hardware component of the RFID Highway system is the Raspberry Pi 3 Model B. All of the expansion boards / modules used for this system are connected and powered through the Raspberry Pi, and the RFID Highway app itself runs in a browser on the Pi. 
+The primary hardware component of the RFID Highway system is the Raspberry Pi 3 Model B. All of the expansion boards / modules used for this system are connected and powered through the Raspberry Pi, and the RFID Highway app itself runs directly in an internet browser on the Pi. The browsers tested to work are Iceweasal (Firefox) and Chromium. 
 
 While in use the Raspberry Pi is controlled primarily through touch controls, but a standard wired or wireless keyboard and mouse can be used as well. 
 
