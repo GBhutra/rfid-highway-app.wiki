@@ -25,7 +25,7 @@ The specifications and features for the Raspberry Pi are listed below:
 
 #RasPiGNSS Expansion Board
 
-The RasPiGNSS "Aldebaran" expansion board is what allows the system to be operated with very accurate GPS positioning. The expansion board includes an NV08C-CSM integrated satellite navigation receiver module and is capable of decimeter GNSS (global navigation satellite system) position accuracy under ideal sky conditions. This expansion board is connected to and powered by the Raspberry Pi through the first 26 GPIO pins on the Pi itself, and it uses a UART serial connection. Additionally, an external GPS antenna is required to utilize the expansion board, which is connected to the RasPiGNSS through an SMA connector. 
+The RasPiGNSS "Aldebaran" expansion board is what allows the system to be operated with very accurate GPS positioning. The expansion board includes an NV08C-CSM integrated satellite navigation receiver module and is capable of decimeter GNSS (global navigation satellite system) position accuracy under ideal sky conditions. This expansion board is connected to and powered by the Raspberry Pi through the first 26 GPIO pins on the Pi itself, and it uses a UART serial connection. Additionally, an external GPS antenna is required to utilize the expansion board, which is connected to the RasPiGNSS through an SMA cable. 
 
 #RFID Reader Module
 
